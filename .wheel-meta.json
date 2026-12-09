@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1154,
+  "structure": "umbrella",
+  "slug": "bigthingbible-154",
+  "project": "australian-big-things-03ceb441691bec17d238a83139383f702178d997",
+  "parent_t1_ref": "bigthingbible-018",
+  "node_role": "buffer",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "australian big things",
+  "intended_url": "https://sitesau.github.io/bigthingbible-154/",
+  "tier": "T2",
+  "writeback_nonce": "ce85709bf5ceb8cb",
+  "links": [
+    {
+      "target_url": "https://sites-e470-1.web.app/australian-big-things-018/",
+      "anchor": "this australian big things guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
